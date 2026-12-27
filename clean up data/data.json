@@ -1,0 +1,37 @@
+[
+    {
+        "age": "25",
+        "feedback": "Great product !! ",
+        "name": "",
+        "rating": "5 "
+    },
+    {
+        "age": "30",
+        "feedback": "ok but late Delivery",
+        "name": "Bob",
+        "rating": "four"
+    },
+    {
+        "feedback": "BAD EXPERIENCE ",
+        "name": " Charlie",
+        "rating": "two"
+    },
+    {
+        "age": "28",
+        "feedback": "Loved it!",
+        "name": "Diana",
+        "rating": "5"
+    },
+    {
+        "age": "20",
+        "feedback": "Average - could be better",
+        "name": "Eve",
+        "rating": "3.5"
+    },
+    {
+        "age": "25",
+        "feedback": "Great product again!",
+        "name": "Alice",
+        "rating": "5"
+    }
+]
